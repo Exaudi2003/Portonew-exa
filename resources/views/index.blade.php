@@ -144,8 +144,8 @@
             class="flex md:hidden flex-col gap-4 py-20 px-10 fixed -right-64 top-0 bottom-0 w-64 z-50 h-screen bg-rose-50 transition duration-500 font-Ovo dark:bg-darkHover dark:text-white">
 
             <div class="absolute right-6 top-6" onclick="closeMenu()">
-                <img src="{{ asset('assets/close-black.png') }}" alt="" class="w-5 cursor-pointer dark:hidden" />
-                <img src="{{ asset('assets/close-white.png') }}" alt="" class="w-5 cursor-pointer hidden dark:block" />
+                <img src="{{ asset('assets/-black.png') }}" alt="" class="w-5 cursor-pointer dark:hidden" />
+                <img src="{{ asset('assets/-white.png') }}" alt="" class="w-5 cursor-pointer hidden dark:block" />
             </div>
 
             @foreach ($nav_items as $item)
@@ -160,7 +160,7 @@
 
     {{-- home section --}}
     <div class="w-11/12 max-w-3xl text-center mx-auto h-screen flex flex-col items-center justify-center gap-4">
-        <img src="{{ asset('assets/profile-img.png') }}" alt="" class="rounded-full w-32" />
+        <img src="{{ asset('assets/-img.png') }}" alt="" class="rounded-full w-32" />
         <h3 class="flex items-end gap-2 text-xl md:text-2xl mb-3 font-Ovo">
             Hi! I&apos;m {{ $site_name }}
             <img src="{{ asset('assets/hand-icon.png') }}" alt="" class="w-6 mb-1" />
@@ -189,7 +189,7 @@
         <h2 class="text-center text-5xl font-Ovo">About me</h2>
         <div class="flex w-full flex-col lg:flex-row items-center gap-20 my-20">
             <div class="max-w-max mx-auto relative">
-                <img src="{{ asset('assets/user-image.png') }}" alt="" class="w-64 sm:w-80 rounded-3xl max-w-none">
+                <img src="{{ asset('assets/.png') }}" alt="" class="w-64 sm:w-80 rounded-3xl max-w-none">
                 <div
                     class="bg-white w-1/2 aspect-square absolute right-0 bottom-0 rounded-full translate-x-1/4 translate-y-1/3 shadow-[0_4px_55px_rgba(149,0,162,0.15)] flex items-center justify-center">
                     <img src="{{ asset('assets/circular-text.png') }}" alt="" class="w-full animate-spin_slow">
